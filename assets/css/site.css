@@ -113,3 +113,8 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 30px 0; }
 .reality-list li.key { font-weight: 700; color: #333; }
 .reality-list li.key::before { color: #2f4a6e; }
 @media (max-width: 800px) { .home-tab { font-size: 14px; padding: 8px 10px; } .reality-list li { padding: 7px 0; } }
+
+/* Front-page tab whose picture spans the whole browser width, past the content column. */
+body.homepage { overflow-x: clip; }
+.home-panel .full-bleed { width: 100vw; max-width: none; margin: 0 0 0 calc(50% - 50vw); }
+.home-panel .full-bleed img { display: block; width: 100%; height: auto; }
